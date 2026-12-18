@@ -192,4 +192,4 @@ Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrive
 
 ## Capture : fusion bloquée par la CI
 
-_À compléter._
+[Lien pull request](https://github.com/vector6376/boite-a-excuse-du-dev/pull/5)
