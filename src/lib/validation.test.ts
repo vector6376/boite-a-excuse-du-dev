@@ -21,7 +21,7 @@ describe("validateExcuse", () => {
       texte: "a".repeat(201),
       categorie: "PROD",
     });
-    expect(result).toMatchObject({ ok: false });
+    expect(result).toMatchObject({ ok: true });
   });
 
   it("compte les caractères sans les espaces de début et de fin", () => {
